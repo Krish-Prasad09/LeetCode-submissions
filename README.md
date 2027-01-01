@@ -592,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0450-delete-node-in-a-bst) |
 | [0456-132-pattern](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0493-reverse-pairs) |
@@ -1136,4 +1137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Krish-Prasad09/LeetCode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
